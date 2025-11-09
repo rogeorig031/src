@@ -1,0 +1,98 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="custom_nav.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <!-- Font Awesome CDN -->
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-KqvU1KQz6O8z8R8M4iyLyaEwLZBkJYqH+iH6dT1J4A6S4lV8p5pR5rwXg7qT9knDqOZ1wVY3rL9t7F8z4Gxkfw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+    />
+</head>
+<body>
+    <!-- Top Header -->
+     <div class="inline-block w-full bg-gray-800">
+        <div class="mx-auto max-w-5xl">
+            <p class="text-gray-100 text-center font-light small p-4">This project is for beginners who feel lost in the web space — those who dream of building something but don’t know where to start. I named it after my mother. Good luck, brother.
+– Rogie</p>
+        </div>
+    </div>
+    <!-- Top Header -->
+
+    <!-- Custom Navigation 1 -->
+    <custom-nav></custom-nav>
+    <!-- Custom Navigation -->
+     
+    <!-- Hero Sections -->
+     <div class="w-full h-auto">
+
+        <!-- Hero Section -->
+        <section class="hero-container">
+            <h1 class="text-center text-balance text-gray-950 font-semibold tracking-tight md:max-w-3xl">Make Your First Project <span class="text-blue-600 ">Look Awesome</span></h1>
+            <p class="text-center paragraph md:max-w-3xl">A beginner-friendly component library that helps you learn by creating. Copy, customize, and see results instantly.</p>
+                <a class="btn-primary" href="">Get Started</a>
+            <div class="flex justify-between items-center gap-12 my-16">
+
+                <svg class="hero-icn" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3.87H4v16h8v-13h5v13h3v-16h-8Z"/>
+                </svg>
+
+                <svg class="hero-icn" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                <path d="m3 2 1.578 17.824L12 22l7.467-2.175L21 2H3Zm14.049 6.048H9.075l.172 2.016h7.697l-.626 6.565-4.246 1.381-4.281-1.455-.288-2.932h2.024l.16 1.411 2.4.815 2.346-.763.297-3.005H7.416l-.562-6.05h10.412l-.217 2.017Z"/>
+                </svg>
+
+                <svg class="hero-icn" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                <path d="m3 2 1.578 17.834L12 22l7.468-2.165L21 2H3Zm13.3 14.722-4.293 1.204H12l-4.297-1.204-.297-3.167h2.108l.15 1.526 2.335.639 2.34-.64.245-3.05h-7.27l-.187-2.006h7.64l.174-2.006H6.924l-.176-2.006h10.506l-.954 10.71Z"/>
+                </svg>
+
+                <svg class="hero-icn" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M11.782 5.72a4.773 4.773 0 0 0-4.8 4.173 3.43 3.43 0 0 1 2.741-1.687c1.689 0 2.974 1.972 3.758 2.587a5.733 5.733 0 0 0 5.382.935c2-.638 2.934-2.865 3.137-3.921-.969 1.379-2.44 2.207-4.259 1.231-1.253-.673-2.19-3.438-5.959-3.318ZM6.8 11.979A4.772 4.772 0 0 0 2 16.151a3.431 3.431 0 0 1 2.745-1.687c1.689 0 2.974 1.972 3.758 2.587a5.733 5.733 0 0 0 5.382.935c2-.638 2.933-2.865 3.137-3.921-.97 1.379-2.44 2.208-4.259 1.231-1.253-.673-2.19-3.443-5.963-3.317Z"/>
+                </svg>
+
+            </div>
+        </section>
+    <!-- Hero Section -->
+    
+    <!-- Element Section -->
+        <section class="section-container">
+            <h2 class="section-heading"><span class="text-blue-600 ">UI</span> Components</h2>
+            <p class="text-center paragraph md:max-w-3xl">A clean, responsive library of reusable UI components — buttons, cards, navbars, and more — built to help you move from idea to interface in minutes.</p>
+            <!-- <div class="btn-primary">Click Here</div> -->
+            <div class="cards-container">
+                <!-- Card -->
+                <card-container
+                title="Button"
+                version="1"
+                link="buttons.html"
+                ></card-container>
+
+                <card-container
+                title="Layout"
+                version="1"
+                link=""
+                ></card-container>
+
+                <card-container
+                title="Component"
+                version="1"
+                link=""
+                ></card-container>
+                <!-- Card -->
+            </div>
+        </section>
+    <!-- Element Section -->
+
+     </div>
+    <!-- Sections -->
+
+        <script defer src="custom_nav.js"></script>
+        <script defer src="customs/card.js"></script>
+
+
+</body>
+</html>
